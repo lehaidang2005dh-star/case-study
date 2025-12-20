@@ -9,22 +9,33 @@
 <body>
     <div class="calculator">
         <input type="text"id="display" disabled>
-        <div class="row">
+
+    <div class="row">
             <button onclick="clearDislplay()">C</button>
             <button onclick="Backspace()">⌫</button>
-            <button onclick="percent()">%</button>
-            <button onclick="append('/')">÷</button>
-        </div>
-        <div class="row">
+        <button onclick="percent()">%</button>
+        <button onclick="append('/')">÷</button>
+    </div>
+
+    <div class="row">
+        <button onclick="sqrt()">√</button>
+        <button onclick="square()">x²</button>
+        <button onclick="append('*')">×</button>
+        <button onclick="append('-')">−</button>
+    </div>
+
+    <div class="row">
         <button onclick="append('7')">7</button>
         <button onclick="append('8')">8</button>
         <button onclick="append('9')">9</button>
+        <button onclick="append('+')">+</button>
     </div>
 
     <div class="row">
         <button onclick="append('4')">4</button>
         <button onclick="append('5')">5</button>
         <button onclick="append('6')">6</button>
+        <button onclick="calculate()">=</button>
     </div>
 
     <div class="row">
@@ -33,6 +44,14 @@
         <button onclick="append('3')">3</button>
     </div>
 
+    <div class="row">
+        <button onclick="toggleSign()">+/-</button>
+        <button onclick="append('0')">0</button>
+        <button onclick="append('.')">.</button>
     </div>
+</div>
+
+<script src="calculator.js"></script>
+
 </body>
 </html>
