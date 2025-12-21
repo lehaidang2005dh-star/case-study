@@ -9,17 +9,22 @@ body {
     margin-top: 60px;
 }
 .calculator {
+    position: absolute;
+    bottom: 20px;
     border: 2px solid #333;
     padding: 15px;
     width: 400px;
+    border-radius: 10px;
 }
 input {
     width: 100%;
-    height: 45px;
+    height: 45px;               /* chiều cao số */
     font-size: 35px;
     text-align: right;
     margin-bottom: 10px;
 }
+
+
 button {
     width: 50px;
     height: 40px;
@@ -27,21 +32,32 @@ button {
     margin: 3px;
     cursor: pointer;
     border-radius: 50px;
-    border: none;        /* xoá viền */
-    outline: none;       /* xoá viền khi click */
-    box-shadow: none;    /* xoá bóng (nếu có) */
-
+    border: none;        
+    outline: none;       
+    box-shadow: none;    
 }
 .row {
     text-align: center;
 }
 .main button {
-    width: 81px;
+    width: 90px;
     height: 50px;
-    font-size: 25px;
+    font-size: 28px;
     border-radius: 25px;
 }
 .main {
     text-align: center;
 }
+.row {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+.display-wrapper {
+    height: 140px;              /* 👈 tăng là nở LÊN */
+    display: flex;
+    align-items: flex-end;      /* 👈 neo đáy */
+}
+
+
 

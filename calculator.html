@@ -7,13 +7,18 @@
     <link rel="stylesheet" href="calculator.css">
 </head>
 <body>
+
     <div class="calculator">
-    <input type="text" id="display" disabled>
+    <div class="display-wrapper">
+  <input type="text" id="display" disabled>
+</div>
+
+
 
     <div class="row">
         <button onclick="append('(')">(</button>
         <button onclick="append(')')">)</button>
-        <button onclick="append('mc')">mc</button>
+        <button onclick="append('mc')">mc</button> 
         <button onclick="append('m+')">m+</button>
         <button onclick="append('m-')">m-</button>
         <button onclick="append('mr')">mr</button>
@@ -55,12 +60,6 @@
         <button onclick="toggleSign()">+/-</button>
         <button onclick="percent()">%</button>
         <button onclick="append('/')">÷</button>
-    </div>
-    <div class="main">
-        <button onclick="sqrt()">√</button>
-        <button onclick="square()">x²</button>
-        <button onclick="append('*')">×</button>
-        <button onclick="append('-')">−</button>
     </div>
     <div class="main">
         <button onclick="append('7')">7</button>
