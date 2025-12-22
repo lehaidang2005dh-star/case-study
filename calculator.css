@@ -18,7 +18,7 @@ body {
 }
 input {
     width: 100%;
-    height: 45px;               /* chiều cao số */
+    height: 45px;               
     font-size: 35px;
     text-align: right;
     margin-bottom: 10px;
@@ -54,9 +54,9 @@ button {
     gap: 12px;
 }
 .display-wrapper {
-    height: 140px;              /* 👈 tăng là nở LÊN */
+    height: 140px;              
     display: flex;
-    align-items: flex-end;      /* 👈 neo đáy */
+    align-items: flex-end;      
 }
 
 

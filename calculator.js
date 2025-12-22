@@ -1,5 +1,14 @@
+
 function append(value) {
-    document.getElementById("display").value += value;
+    let display = document.getElementById("display");
+    
+    if (value === 'x') value = '*';
+    if (value === '÷') value = '/';
+    if (value === ',') value = '.';
+    if (value === 'π') value = Math.PI;
+    if (value === 'e') value = Math.E;
+
+    display.value += value;
 }
 
 function clearDisplay() {
@@ -11,31 +20,32 @@ function backspace() {
     display.value = display.value.slice(0, -1);
 }
 
-function calculate() {
+function toggleSign() {
     let display = document.getElementById("display");
-    try {
-        display.value = eval(display.value);
-    } catch {
-        display.value = "Lỗi";
+    if (display.value) {
+        display.value = parseFloat(display.value) * -1;
     }
 }
 
 function percent() {
     let display = document.getElementById("display");
-    display.value = display.value / 100;
+    if (display.value) {
+        display.value = parseFloat(display.value) / 100;
+    }
 }
 
-function sqrt() {
+function calculate() {
     let display = document.getElementById("display");
-    display.value = Math.sqrt(display.value);
+    let expression = display.value;
+
+    try {
+        
+        expression = expression.replace(/x/g, '*').replace(/÷/g, '/').replace(/,/g, '.');
+        
+        display.value = Number(eval(expression).toFixed(8)); 
+    } catch {
+        display.value = "Lỗi";
+    }
 }
 
-function square() {
-    let display = document.getElementById("display");
-    display.value = Math.pow(display.value, 2);
-}
 
-function toggleSign() {
-    let display = document.getElementById("display");
-    display.value = display.value * -1;
-}
